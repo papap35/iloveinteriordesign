@@ -2,7 +2,7 @@
 
 文山透天 3F 開放式套房（660×540 cm，約 10.8 坪＋前陽台）的平面配置圖與 3D 預覽。
 
-- `site/` 對外發佈內容：`index.html`（入口）、`floorplan.html`（平面 v57）、`viewer3d.html`（3D v32）、`angles/`（23 張角度圖）
+- `site/` 對外發佈內容：`index.html`（入口）、`floorplan.html`（平面 v57）、`viewer3d.html`（3D v32）、`angles/`（24 張角度圖（v32 重拍））
 - `src/app.js` 3D 場景原始碼；`scripts/build.py` 把 three.js r149 與 app.js 組成單檔 `site/viewer3d.html`
 - `npm install && npm run build && npm run check` 本地重建與檢查
 
