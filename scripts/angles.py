@@ -4,7 +4,7 @@
 import os,re,sys
 from playwright.sync_api import sync_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));SITE=os.path.join(ROOT,'site')
-VIEWS=[('sw','西南斜視'),('se','東南斜視'),('nw','西北斜視'),('ne','東北斜視'),('top','俯視'),('entry','玄關'),('living','客廳'),('living2','客廳（電視側）'),('av','5.1 影音區'),('study','書房'),('bedroom','臥室'),('bath','衛浴'),('closet','更衣室'),('wd','衣櫃（東牆）'),('mk','化妝桌'),('lt','夜間・俯視'),('nl','夜間・客廳'),('nb','夜間・臥室'),('ns','夜間・書房'),('out','窗外（南）'),('outn','窗外（北）'),('no','夜間・窗外（南）'),('nbo','夜間・窗外（北）'),('bal','前陽台外觀'),('free','自由視角')]
+VIEWS=[('sw','西南斜視'),('se','東南斜視'),('nw','西北斜視'),('ne','東北斜視'),('top','俯視'),('entry','玄關'),('living','客廳'),('living2','客廳（電視側）'),('av','5.1 影音區'),('study','書房'),('bedroom','臥室'),('bath','衛浴'),('closet','更衣室'),('wd','衣櫃（東牆）'),('balst','陽台層架（東牆）'),('balco','陽台層架（走廊）'),('mk','化妝桌'),('lt','夜間・俯視'),('nl','夜間・客廳'),('nb','夜間・臥室'),('ns','夜間・書房'),('out','窗外（南）'),('outn','窗外（北）'),('no','夜間・窗外（南）'),('nbo','夜間・窗外（北）'),('bal','前陽台外觀'),('free','自由視角')]
 os.makedirs(os.path.join(SITE,'angles'),exist_ok=True)
 for f in os.listdir(os.path.join(SITE,'angles')):
     if f.endswith('.png'):os.remove(os.path.join(SITE,'angles',f))

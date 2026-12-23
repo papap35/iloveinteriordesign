@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>開放式套房平面配置 v58</title>
+<title>開放式套房平面配置 v59</title>
 <style>
 body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:#f6f5f2;color:#222;margin:0;padding:16px}
 .wrap{max-width:980px;margin:auto}
@@ -18,10 +18,10 @@ ul{margin:0;padding-left:18px}
 .chip{display:inline-block;padding:1px 9px;border-radius:10px;font-size:12px;margin-right:6px;color:#333}
 h2{font-size:18px;margin:26px 0 4px}
 </style></head><body><div class="wrap">
-<h1>開放式套房平面配置 v52（5.1 配置・書房高窗・與 3D v33 同步・660 × 540 cm）</h1>
+<h1>開放式套房平面配置 v52（5.1 配置・書房高窗・與 3D v34 同步・660 × 540 cm）</h1>
 <p class="sub">單位：公分。上方為北側。這版每道牆都畫成實際厚度 12，房間標的是淨尺寸（牆面到牆面）；牆厚優先從臥室、浴室以外扣除，保住浴室與臥室的淨空。承重牆與柱梁尚未確認，位置僅供參考。</p>
 
-<svg viewBox="-50 -40 760 690" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-50 -40 760 1160" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <pattern id="tile" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" fill="none" stroke="#c9dbe8" stroke-width=".6"/></pattern>
 <pattern id="wood" width="660" height="12" patternUnits="userSpaceOnUse"><line x1="0" y1="12" x2="660" y2="12" stroke="#efe6d6" stroke-width="1"/></pattern>
@@ -92,7 +92,7 @@ h2{font-size:18px;margin:26px 0 4px}
 <!-- AC v45 -->
 <rect x="155" y="4" width="85" height="14" rx="2" fill="#e3f1fa" stroke="#2a78a8"/><text class="s" x="197" y="14" text-anchor="middle" fill="#2a78a8" style="font-size:8px">冷氣室內機（北牆・窗上方）</text>
 <rect x="462" y="275" width="85" height="12" rx="2" fill="#e3f1fa" stroke="#2a78a8"/><text class="s" x="504" y="284" text-anchor="middle" fill="#2a78a8">冷氣室內機</text><line x1="504" y1="290" x2="504" y2="330" stroke="#2a78a8" stroke-dasharray="3 3" marker-end="url(#ab)"/>
-<rect x="540" y="550" width="110" height="26" fill="#f0f0f0" stroke="#888" stroke-dasharray="4 3"/><text class="s" x="595" y="561" text-anchor="middle" fill="#555">室外機＋洗烘衣機</text><text class="s" x="595" y="572" text-anchor="middle" fill="#555">（前陽台）</text>
+<rect x="540" y="550" width="110" height="26" fill="#f0f0f0" stroke="#888" stroke-dasharray="4 3"/><text class="s" x="595" y="561" text-anchor="middle" fill="#555">室外機＋洗烘衣機</text><text class="s" x="595" y="572" text-anchor="middle" fill="#555">（前陽台，詳見下方）</text>
 <rect x="30" y="263" width="78" height="12" fill="#7fb5d9" stroke="#2a78a8"/><rect x="112" y="263" width="78" height="12" fill="#7fb5d9" stroke="#2a78a8"/><text class="s" x="110" y="293" text-anchor="middle" fill="#2a78a8" style="font-size:8px">氣密高窗 160（臥室⇄書房，窗台 188）</text>
 <rect x="232" y="420" width="94" height="12" fill="#7fb5d9" stroke="#2a78a8"/><text class="s" x="279" y="415" text-anchor="middle" fill="#2a78a8" style="font-size:8px">高窗 94（書房⇄玄關，窗台 188）</text>
 <!-- STUDY display -->
@@ -147,10 +147,38 @@ h2{font-size:18px;margin:26px 0 4px}
 <polyline points="390,500 430,430 470,330 482,312" fill="none" stroke="#b0651a" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar)"/><text class="s" x="432" y="395" fill="#b0651a">③ →客廳</text>
 <polyline points="195,205 270,205 340,212 392,226" fill="none" stroke="#2a78a8" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="-30" y1="0" x2="-30" y2="540" stroke="#999"/><text class="s" transform="translate(-36 270) rotate(-90)" text-anchor="middle">540</text><text class="s" x="330" y="-40" text-anchor="middle">660</text>
+
+<!-- BALCONY detail, drawn at y+80 below the plan; balcony coordinates x0-660, z540-990 -->
+<g transform="translate(0,80)">
+<text x="330" y="530" text-anchor="middle" font-size="15" font-weight="700" fill="#1f3b57">前陽台（有雨遮）　戶外儲物層架配置</text>
+<rect x="0" y="560" width="235" height="270" fill="#e4e0d8" stroke="#999"/><text class="s" x="117" y="690" text-anchor="middle" fill="#777">樓梯間</text><text class="s" x="117" y="702" text-anchor="middle" fill="#777">（目前實心）</text>
+<rect x="235" y="560" width="425" height="385" fill="#f4f1ea" stroke="#666" stroke-width="2"/>
+<rect x="235" y="560" width="7" height="270" fill="#bdb6a6"/><rect x="660" y="560" width="8" height="430" fill="#bdb6a6"/>
+<rect x="0" y="830" width="235" height="115" fill="#efebe2" stroke="#999"/><text class="s" x="120" y="852" text-anchor="middle" fill="#777">走廊（有頂）</text>
+<rect x="3" y="836" width="55" height="55" fill="none" stroke="#999" stroke-dasharray="3 2"/><text class="s" x="30" y="866" text-anchor="middle" fill="#777">爬梯</text><text class="s" x="30" y="877" text-anchor="middle" fill="#777">（屋頂）</text>
+<rect x="0" y="945" width="660" height="45" fill="#cfe3c2" stroke="#7a9a6a"/><text class="s" x="330" y="972" text-anchor="middle" fill="#4a6a3a">既有花圃台（高 70）</text>
+<rect x="245" y="553" width="73" height="8" fill="#7fb5d9" stroke="#2a78a8"/><text class="s" x="282" y="580" text-anchor="middle" fill="#2a78a8">陽台門</text><text class="s" x="440" y="580" text-anchor="middle" fill="#2a78a8">↑ 客廳落地窗（不被層架擋住）</text>
+<rect x="565" y="568" width="70" height="30" fill="#e8e8e8" stroke="#888"/><text class="s" x="600" y="587" text-anchor="middle" fill="#555">冷氣室外機</text>
+<rect x="242" y="638" width="65" height="65" fill="#f2f2f2" stroke="#888"/><text class="s" x="274" y="672" text-anchor="middle" fill="#555">洗烘衣機</text>
+<rect x="242" y="708" width="60" height="120" fill="#f2ede4" stroke="#999"/><text class="s" x="272" y="772" text-anchor="middle" fill="#777" transform="rotate(-90 272 772)">洗衣檯＋水槽</text>
+<rect x="368" y="708" width="60" height="120" fill="#e8d5b0" stroke="#a88"/><text class="s" x="398" y="772" text-anchor="middle" fill="#777" transform="rotate(-90 398 772)">工作桌</text>
+<rect x="335" y="892" width="85" height="50" fill="#efe9dc" stroke="#999"/><text class="s" x="377" y="921" text-anchor="middle" fill="#777">戶外桌</text>
+<g stroke="#888" stroke-dasharray="4 3"><line x1="453" y1="725" x2="600" y2="725"/><line x1="453" y1="765" x2="600" y2="765"/><line x1="453" y1="805" x2="600" y2="805"/><line x1="453" y1="845" x2="600" y2="845"/></g><text class="s" x="525" y="715" text-anchor="middle" fill="#777">曬衣桿（縮短到 x600）</text>
+<rect x="575" y="885" width="80" height="55" fill="#e6e0d2" stroke="#999"/><text class="s" x="615" y="916" text-anchor="middle" fill="#777">既有防水櫃</text>
+<rect x="609" y="620" width="46" height="122" fill="#cfd8e0" stroke="#2a78a8" stroke-width="2"/><rect x="609" y="742" width="46" height="122" fill="#cfd8e0" stroke="#2a78a8" stroke-width="2"/>
+<text class="s" x="632" y="682" text-anchor="middle" fill="#1f3b57" transform="rotate(-90 632 682)" style="font-size:9px;font-weight:700">層架 A 122×46</text><text class="s" x="632" y="804" text-anchor="middle" fill="#1f3b57" transform="rotate(-90 632 804)" style="font-size:9px;font-weight:700">層架 B 122×46</text>
+<rect x="62" y="897" width="122" height="46" fill="#cfd8e0" stroke="#2a78a8" stroke-width="2"/><rect x="184" y="897" width="46" height="46" fill="#cfd8e0" stroke="#2a78a8" stroke-width="2"/>
+<text class="s" x="123" y="924" text-anchor="middle" fill="#1f3b57" style="font-size:9px;font-weight:700">層架 C 122×46</text><text class="s" x="207" y="924" text-anchor="middle" fill="#1f3b57" style="font-size:9px;font-weight:700">D 46×46</text>
+<line x1="62" y1="868" x2="235" y2="868" stroke="#b0651a" stroke-width="1.5" marker-end="url(#ar)"/><text class="s" x="150" y="862" text-anchor="middle" fill="#b0651a">走廊通道淨寬約 61（通往爬梯）</text>
+<text class="s" x="560" y="612" text-anchor="middle" fill="#555">層架 A 起點離室外機出風口 ≥ 40</text>
+<text x="330" y="1010" text-anchor="middle" font-size="11" fill="#444">鐵力士層架（假設 122×46×183，4 層）共 4 組：3 組 122 寬＋1 組 46 寬，罩上防曬防雨罩；總層板面積約 7.6 m²</text>
+<text x="330" y="1026" text-anchor="middle" font-size="10" fill="#777">罩子底部留 5–8 cm 通風縫；瓦斯罐、睡袋、鋰電池不放戶外</text>
+</g>
 </svg>
 
 <div class="grid">
-<div class="card"><h3>v58 更新（對應 3D v26～v33）</h3><ul>
+<div class="card"><h3>v59 更新（對應 3D v26～v34）</h3><ul>
+<li><b>前陽台戶外露營儲物</b>：用你現有的鐵力士層架（假設 122×46×183，若尺寸不同請告訴我）加專用防曬防雨罩，共 4 組：東牆 2 組（x609–655、z620–864，起點離室外機出風口 ≥ 40）＋有頂走廊 2 組（x62–230、z897–943，留 61 寬通道通往屋頂爬梯）。為了讓出東牆，曬衣桿縮短到 x600（曬衣量約減少四成）。層板面積合計約 7.6 m²，帳篷、桌椅、爐具、冰桶都放得下；瓦斯罐、睡袋、鋰電池不放戶外。平面圖下方新增前陽台俯視。</li>
 <li><b>東牆衣櫃改上下雙吊</b>：東牆三格中，南、北兩格（各約 42 寬）改成上下兩層吊桿——上桿 y213 掛襯衫外套（衣長約 75）、層板 y118、下桿 y112 掛短衣物（衣長約 72），底部保留一層抽屜；中間格維持層板＋三層抽屜放針織與折疊衣物。吊掛長度約增加 80 cm（概算增加四成），代價是少 6 個抽屜，內衣襪類改放西側大格抽屜與床尾抽屜。</li>
 <li><b>臥室冷氣換到後窗側</b>：室內機從南側隔間牆（書房那面）移到北牆、第二扇窗（x140–245）的正上方，位置 x155–240、離地約 207–235；為了讓出機身高度，臥室兩扇窗的窗頂從 225 降到 200（窗台 95 不變，高度 105）。冷媒管與排水要從北牆走天花一路到前陽台室外機，約 9～10 m，請設計師確認管長與落差；北牆是外牆，吊掛冷氣的位置要確認牆體強度。</li>
 <li><b>5.1 聲道</b>：電視櫃加深到 44 cm；中間放中置喇叭，兩端是前置左右；下層北側門後是薄型重低音，中間門後是擴大機（透氣網門）；側環繞用無線喇叭，北側壁掛在隔間牆上、南側用落地腳架立在落地窗前（腳架旁走道約 20 cm）。黑膠機搬到北側書櫃最下層層板。</li>

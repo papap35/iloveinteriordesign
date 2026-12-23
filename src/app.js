@@ -492,11 +492,20 @@ XB(368,428,22,25,708,828,WD);for(const z of [714,758])XB(374,420,25,48,z,z+40,[0
 XB(335,420,70,74,892,942,[0xefe9dc,0x3a3a3f]);for(const [x,z] of [[339,896],[414,896],[339,938],[414,938]])XB(x-1,x+2,-3,70,z-1,z+2,STL);
 for(const x of [360,395]){const s=new THREE.Mesh(new THREE.CylinderGeometry(12,12,3,16),XM(0xefe9dc,0x3a3a3f));s.position.set(x,41,874);EXT.add(s);XB(x-1,x+1,-3,40,873,875,STL);}
 // --- drying zone: 4 rods (x453-643) staggered high/low, with hanging clothes
-for(const [z,y] of [[725,205],[765,188],[805,205],[845,188]]){XB(453,643,y,y+2.5,z-1.2,z+1.2,STL);for(const x of [455,641])XB(x-.8,x+.8,y,262,z-.8,z+.8,STL);
- const cc=[0xe86a6a,0x5b9bd5,0xf2f2f2,0xf0c64a,0x6fbf8a,0xb48ad9,0xf4a261];for(let k=0;k<6;k++){const w=24+((k*7+z)%4)*8,h=48+((k*11+z)%3)*14;XB(468+k*28,468+k*28+w*.8,y-h,y,z-.8,z+.8,[cc[(k+z)%7],0x34343c]);}}
+for(const [z,y] of [[725,205],[765,188],[805,205],[845,188]]){XB(453,600,y,y+2.5,z-1.2,z+1.2,STL);for(const x of [455,598])XB(x-.8,x+.8,y,262,z-.8,z+.8,STL);
+ const cc=[0xe86a6a,0x5b9bd5,0xf2f2f2,0xf0c64a,0x6fbf8a,0xb48ad9,0xf4a261];for(let k=0;k<4;k++){const w=24+((k*7+z)%4)*8,h=48+((k*11+z)%3)*14;XB(468+k*28,468+k*28+w*.8,y-h,y,z-.8,z+.8,[cc[(k+z)%7],0x34343c]);}}
 // --- waterproof storage cabinet 80x55 at the east wall
 XB(575,655,-3,120,885,940,[0xe6e0d2,0x34322d]);XB(575,655,118,122,885,940,[0xcfc8b8,0x30302e]);
 XB(565,635,0,55,548,578,WHT);{const f=new THREE.Mesh(new THREE.CylinderGeometry(17,17,3,20),XM(0x555a60,0x1a1c20));f.rotation.x=Math.PI/2;f.position.set(600,28,546.5);EXT.add(f);}
+// --- outdoor camping storage: own Metro-type wire shelves (122x46x183) with sun/rain covers; 2 on the east wall (x609-655, z620-864), 2 in the roofed corridor (x62-230, z897-943)
+{const CV=[0xaeb4ba,0x2a2e34],CVD=[0x6f757c,0x20242a],STP=[0x3a3f46,0x15181c];
+ const cover=(x0,z0,x1,z1,front)=>{XB(x0,x1,8,183,z0,z1,CV);XB(x0-.5,x1+.5,176,184,z0-.5,z1+.5,CVD);XB(x0-.5,x1+.5,8,14,z0-.5,z1+.5,CVD);
+  for(const t of [.25,.75]){if(front==='w')XB(x0-1.2,x0,14,176,z0+(z1-z0)*t-1.5,z0+(z1-z0)*t+1.5,STP);else XB(x0+(x1-x0)*t-1.5,x0+(x1-x0)*t+1.5,14,176,z1,z1+1.2,STP);}
+  for(const y of [60,110,160]){if(front==='w')XB(x0-.6,x0,y,y+2,z0+2,z1-2,CVD);else XB(x0+2,x1-2,y,y+2,z1,z1+.6,CVD);}
+  for(const [x,z] of [[x0+2,z0+2],[x1-2,z0+2],[x0+2,z1-2],[x1-2,z1-2]])XB(x-1,x+1,-3,8,z-1,z+1,STP);};
+ cover(609,620,655,742,'w');cover(609,742,655,864,'w');
+ cover(62,897,184,943,'n');cover(184,897,230,943,'n');
+ COLF.push([609,620,655,864],[62,897,230,943]);}
 COLF.push([565,548,635,578],[242,638,307,703],[242,708,302,783],[242,783,302,828],[368,708,428,828],[335,892,420,942],[575,885,655,940],[3,836,58,891],[0,945,660,990]);
 buildVeg();
 EXT.visible=false;
@@ -516,6 +525,8 @@ const V={
  study:{p:[335,170,412],t:[40,60,335],cut:260,fov:86},
  bedroom:{p:[256,175,256],t:[40,40,110],cut:260,fov:84},
  bath:{p:[480,160,250],t:[600,50,60],cut:260,fov:72},
+ balst:{p:[300,190,640],t:[640,70,760],cut:260,fov:78},
+ balco:{p:[340,170,850],t:[110,85,915],cut:260,fov:80},
  wd:{p:[337,150,95],t:[460,125,118],cut:260,fov:88},
  closet:{p:[365,165,255],t:[365,100,20],cut:260,fov:64},
  mk:{p:[365,125,115],t:[365,82,10],cut:260,fov:62},
