@@ -1,0 +1,1 @@
+{"name":"iloveinteriordesign","private":true,"version":"1.0.0","scripts":{"build":"python3 scripts/build.py","check":"python3 scripts/check.py"},"devDependencies":{"three":"0.149.0"}}
