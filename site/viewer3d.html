@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>開放式套房 3D 預覽 v32</title>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>開放式套房 3D 預覽 v33</title>
 <style>body{margin:0;font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;background:#e4e2dd;color:#333}
 #bar{position:fixed;top:0;left:0;right:0;z-index:2;display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;background:rgba(255,255,255,.85);backdrop-filter:blur(6px)}
 button{border:1px solid #bbb;background:#fff;border-radius:16px;padding:5px 12px;font-size:13px;cursor:pointer}button.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
@@ -192,20 +192,22 @@ function rrPath(p,w,d,r){p.moveTo(-w/2+r,-d/2);p.lineTo(w/2-r,-d/2);p.quadraticC
  {const WARD=(xb,dir,west)=>{const X=u=>xb+dir*u;const bx=(u0,u1,z0,z1,h,mat,y0)=>{const a=X(u0),b=X(u1);return box(Math.min(a,b),z0,Math.max(a,b),z1,h,mat,y0||0);};
    const Wd=M(0xe3d1af),IN=M(0xd9c6a2),DR=M(0xe9d9b8),HD=MET(),CL=[0xc9bfae,0x6f8a8f,0xe3d9c6,0x8a6a5a,0x3e4a52,0xd6a7a0,0xa4b49a,0xf0ece2];
    const Z=west?[50,122,180]:[50,92,136,180],C=west?[86]:[72,115,159],hw=west?33:20;
-   bx(0,2,50,182,240,IN,0);for(const z of Z)bx(0,60,z,z+2,240,Wd,0);bx(0,60,50,182,3,Wd,237);bx(0,60,50,182,2,Wd,90);
-   for(const c of C)for(const y0 of [2,31,60]){bx(58,60,c-hw,c+hw,27,DR,y0);bx(60,61.4,c-6,c+6,1.4,HD,y0+20);}
+   bx(0,2,50,182,240,IN,0);for(const z of Z)bx(0,60,z,z+2,240,Wd,0);bx(0,60,50,182,3,Wd,237);if(west)bx(0,60,50,182,2,Wd,90);else bx(0,60,92,136,2,Wd,90);
+   for(const c of C)for(const y0 of ((west||c===115)?[2,31,60]:[2])){bx(58,60,c-hw,c+hw,27,DR,y0);bx(60,61.4,c-6,c+6,1.4,HD,y0+20);}
    if(west){bx(2,58,52,120,1.5,Wd,150);bx(2,58,52,120,1.5,Wd,195);bx(24,25.5,52,120,1.5,HD,213);
     for(let k=0;k<10;k++)bx(14,38,55+k*6.3,57.6+k*6.3,62,M(CL[(k*3+xb)%8]),148);
     for(let s=0;s<3;s++)bx(8,48,56+s*21,72+s*21,16+((s*7)%9),M(CL[(s+xb)%8]),92);
     for(let s=0;s<3;s++)bx(8,48,56+s*21,72+s*21,18,M(CL[(s*2+3)%8]),152);
     bx(10,50,56,118,20,M(0xc9b48a),197);}
-   else{bx(2,58,94,136,1.5,Wd,150);bx(2,58,94,136,1.5,Wd,195);bx(2,58,138,180,1.5,Wd,120);
+   else{bx(2,58,94,136,1.5,Wd,150);bx(2,58,94,136,1.5,Wd,195);bx(2,58,138,180,1.5,Wd,118);
    bx(24,25.5,52,92,1.5,HD,213);bx(24,25.5,138,180,1.5,HD,213);
-   for(let k=0;k<6;k++)bx(14,38,55+k*6.3,57.6+k*6.3,62,M(CL[(k*3+xb)%8]),148);
-   for(let k=0;k<6;k++)bx(14,38,141+k*6.3,143.6+k*6.3,44,M(CL[(k*5+2)%8]),168);
+   // double-hang bays (z50-92, z136-180): upper rod y213 (clothes y135-211), shelf y118, lower rod y112 (clothes y35-110), one drawer tier at the bottom
+   for(let k=0;k<6;k++){bx(14,38,55+k*6.3,57.6+k*6.3,76,M(CL[(k*3+xb)%8]),135);bx(14,38,55+k*6.3,57.6+k*6.3,72,M(CL[(k*5+1)%8]),37);}
+   for(let k=0;k<6;k++){bx(14,38,141+k*6.3,143.6+k*6.3,76,M(CL[(k*5+2)%8]),135);bx(14,38,141+k*6.3,143.6+k*6.3,72,M(CL[(k*3+4)%8]),37);}
+   bx(2,58,52,92,1.5,Wd,118);bx(24,25.5,52,92,1.5,HD,112);bx(24,25.5,138,180,1.5,HD,112);
    for(let s=0;s<3;s++)bx(8,48,97+s*13,107+s*13,16+((s*7)%9),M(CL[(s+xb)%8]),92);
    for(let s=0;s<3;s++)bx(8,48,97+s*13,107+s*13,18,M(CL[(s*2+3)%8]),152);
-   bx(10,50,97,133,20,M(0xc9b48a),197);bx(10,50,141,179,22,M(0xc9b48a),122);bx(12,40,146,170,10,M(0xe9e1d3),145);}};
+   bx(10,50,97,133,20,M(0xc9b48a),197);}};
   WARD(272,1,true);WARD(458,-1,false);
   // dehumidifying electronic closet 60W x 62D x 185H in the south end of the west wardrobe (z122-182); hinge on the south edge (opens ~180deg flat against the side)
   box(272.5,122,334,182,185,M(0xe9e6df),0);box(334,123,335.6,181,181,M(0x2d3236,{roughness:.25}),2);box(335.6,128,336.4,134,150,MET(),20);box(335.6,170,336.6,176,3,M(0x6fd0a0,{emissive:0x2a7a55,emissiveIntensity:.8}),165);box(335.6,150,336.2,172,10,M(0xdfe3e6),165-14);box(272,122,334,182,52,M(0xe3d1af),185);
